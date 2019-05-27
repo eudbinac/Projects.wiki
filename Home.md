@@ -1,3 +1,3 @@
 Welcome to the Projects wiki!
 
-                                                **Projects by Emma Uđbinac**
+                                       **Projects by Emma Uđbinac**
