@@ -1,5 +1,4 @@
 ***
-# Projects
 
 ## Content
 * [About](https://github.com/Projects/wiki/wiki#about)
